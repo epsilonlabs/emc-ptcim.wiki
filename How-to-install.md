@@ -1,1 +1,0 @@
-This describes how to install PTC-IM driver for Epsilon.
