@@ -1,5 +1,7 @@
 #Welcome
-Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)"
+Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)".
+
+
 
 ##How to install and run Epsilon with PTC Integrity Modeler support
 
@@ -59,10 +61,8 @@ Before using Epsilon for accessing your PTC IM models you need to install the PT
 Double click the eclipse.exe file located in the folder you have extracted the Eclipse zip archive. Select your workspace. Assuming you have Eclipse, Epsilon and the PTC IM driver installed as described in the [previous steps](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install)) you are ready to create new projects and Epsilon scripts to manage your models.
 
 ##How to create and run a new script
-###General information
 
 Epsilon consists of a number of model management languages each of which offers different model management functionality. For example, the Epsilon Generation Language (EGL) can be used to generate textual artifacts (e.g. code) from models. The base (core) language for all the others is the Epsilon Object Language (EOL), a language that can be used to query models. All the other languages inherit for EOL and thus can run all the EOL commands along with their own specific ones. The are many languages available in Epsilon, among others the Epsilon Validation Language (EVL) for check constraints in models, the Epsilon Transformation Language (ETL) for model-to-model transformation, the Epsilon Merging Language (EML) for model merging, etc. The [Epsilon website](http://www.eclipse.org/epsilon/) and the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) contain a complete list of the available Epsilon languages, [documentation](http://www.eclipse.org/epsilon/doc/) and [examples](http://www.eclipse.org/epsilon/examples/).
-
 
 ###Create a project
 Before creating your scripts you need to create a Project.
@@ -72,7 +72,7 @@ Before creating your scripts you need to create a Project.
 3. Click Next.
 4. Give a name to your project (e.g. MyProject) and click Finish.
 
-####Create and run an EOL script
+###Create and run an EOL script
 As EOL is the core language of Epsilon and its commands are available and can be included in the other languages the first tutorial will be on how to create and run an EOL script to query a model.
 
 1. Create a new EOL file.
@@ -111,7 +111,7 @@ As EOL is the core language of Epsilon and its commands are available and can be
 
 **TODO: UPLOAD AND SHARE AN EOL SCRIPT**
 
-####Create and run an EVL script
+###Create and run an EVL script
 
 EVL is the language that check for the violation of constraints in models. The following instructions describe the creation and the execution of an EVL script.
 
