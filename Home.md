@@ -72,7 +72,7 @@ As EOL is the core language of Epsilon and its commands are available and can be
 			("Number of classes: " + allClasses.size()).println();
 			for (c in allClasses) {
 				c.name.println();
-			}
+			} 
 
 The identifier `M` is the model the script needs to access (more information on this follow). The method `all()` returns all the elements of the preceding type. The method `size()` returns the size of the collection. The attribute _name_ of the elements is accessed by typing the ``.name`` command after the element. All the available methods along with examples can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 
