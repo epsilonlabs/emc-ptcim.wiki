@@ -139,7 +139,7 @@ context M!Class {
     }
   }
 ```
-    This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
+This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 3. Run the script by creating a Run Configuration.
     1. Right click on the script file under the project and select Run As --> Run configurations...
     2. From the wizard that opens _double_ click on the EVL Validation entry in the list on the left to create a new run configuration for your script.
