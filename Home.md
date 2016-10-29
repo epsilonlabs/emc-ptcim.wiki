@@ -1,5 +1,5 @@
 #Welcome
-Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki/Home/_edit#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki/Home/_edit#how-to-create-and-run-a-new-script)"
+Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)"
 
 ##How to install and run Epsilon with PTC Integrity Modeler support
 
