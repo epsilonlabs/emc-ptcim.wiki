@@ -33,9 +33,9 @@ Before using Epsilon for accessing your PTC IM models you need to install the PT
 2. Select the workspace.
 3. Navigate to Help --> Install new software... from the top menu.
 4. In the window that opens click the "Add..." button.
-    1. Insert a name for the PTC IM driver's update site (e.g. Epsilon PTC IM).
-    2. Copy and paste this URL in the Location field: https://dl.bintray.com/zolotas4/EpsilonPTC
-    3. Click the OK button.
+    - Insert a name for the PTC IM driver's update site (e.g. Epsilon PTC IM).
+    - Copy and paste this URL in the Location field: https://dl.bintray.com/zolotas4/EpsilonPTC
+    - Click the OK button.
 5. From the next screen select to install the _EMC PTC Integrity Modeler_ package as shown in the screenshot below. Click Next.
 [[/images/PTCDriverInstall1.png]]
 6. Click next in the next screen.
@@ -61,10 +61,10 @@ Before creating your scripts you need to create a Project.
 As EOL is the core language of Epsilon and its commands are available and can be included in the other languages the first tutorial will be on how to create and run an EOL script to query a model.
 
 1. Create a new EOL file.
-    1. Click File --> New --> Other...
-    2. Navigate to the Epsilon folder in the wizard and select the EOL program entry. Click Next.
-    3. Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEOLScript.eol). 
-    4. Click Finish. The script file is created.
+    - Click File --> New --> Other...
+    - Navigate to the Epsilon folder in the wizard and select the EOL program entry. Click Next.
+    - Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEOLScript.eol). 
+    - Click Finish. The script file is created.
 2. Start writing commands to query your models. For example, the following script get all the elements of type _Class_ in the model and returns their name (property/attribute _name_ of the element).
    
 	```javascript
@@ -76,22 +76,22 @@ As EOL is the core language of Epsilon and its commands are available and can be
 	```
 `M` is the model the script needs to access (more information on this follow). The method `all()` returns all the elements of the preceding type. The method `size()` returns the size of the collection. The attribute _name_ of the elements is accessed by typing the ``.name`` command after the element. All the available methods along with examples can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 3. Run the script by creating a Run Configuration.
-    1. Right click on the script file under the project and select Run As --> Run configurations...
-    2. From the wizard that opens _double_ click on the EOL Program entry in the list on the left to create a new run configuration for your script.
-    3. Click on the run configuration generated under the EOL Program entry (this should have the name of your script filename (e.g. myEOLScript).
-    4. On the right panel navigate to the Models tab.
-    5. Click the Add... button.
-    6. Select the PTC IM Model entry as shown in the screenshot below. 
+    - Right click on the script file under the project and select Run As --> Run configurations...
+    - From the wizard that opens _double_ click on the EOL Program entry in the list on the left to create a new run configuration for your script.
+    - Click on the run configuration generated under the EOL Program entry (this should have the name of your script filename (e.g. myEOLScript).
+    - On the right panel navigate to the Models tab.
+    - Click the Add... button.
+    - Select the PTC IM Model entry as shown in the screenshot below. 
     [[/images/addModelTypeWindow.png]]
-    7. A new window opens where model information should be provided as shown in the screenshot below.
+    - A new window opens where model information should be provided as shown in the screenshot below.
     [[/images/modelIsOpen.png]]
-        1. Name: The name of the model that will be used in **Epsilon Scripts** (e.g. M)
-        2. Reference: The model as this appears in the Model Explorer in PTC IM. This should be populated by clicking the Open Model button (See screenshot below). The Server, Repository and Version fields are populated automatically.
+        - Name: The name of the model that will be used in **Epsilon Scripts** (e.g. M)
+        - Reference: The model as this appears in the Model Explorer in PTC IM. This should be populated by clicking the Open Model button (See screenshot below). The Server, Repository and Version fields are populated automatically.
         [[/images/openModel.png]]
-        3. If you don't want to run the script on the whole model but just in a specific element (and its children) then click the Select element as root. If you know the id of the element you can directly write it in the Id of the root element field. if not, open the model in the Integrity Modeler and select the desired root element. Return to the run configuration window and click the Find ID button to automatically retrieve the id of the root element.
-        4. Click OK.
-    8. Click Apply and Run.
-    9. The results of running the script on the model should be presented in the Console view of Eclipse as shown below. You can open the Console view in case it is not visible by navigating to Window --> Show View --> Console.
+        - If you don't want to run the script on the whole model but just in a specific element (and its children) then click the Select element as root. If you know the id of the element you can directly write it in the Id of the root element field. if not, open the model in the Integrity Modeler and select the desired root element. Return to the run configuration window and click the Find ID button to automatically retrieve the id of the root element.
+        - Click OK.
+    - Click Apply and Run.
+    - The results of running the script on the model should be presented in the Console view of Eclipse as shown below. You can open the Console view in case it is not visible by navigating to Window --> Show View --> Console.
     [[/images/EOLExecutedConsoleOnly.png]]
 
 **TODO: UPLOAD AND SHARE AN EOL SCRIPT**
