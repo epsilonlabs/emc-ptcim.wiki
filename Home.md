@@ -61,20 +61,23 @@ Before creating your scripts you need to create a Project.
 As EOL is the core language of Epsilon and its commands are available and can be included in the other languages the first tutorial will be on how to create and run an EOL script to query a model.
 
 1. Create a new EOL file.
-    - Click File --> New --> Other...
-    - Navigate to the Epsilon folder in the wizard and select the EOL program entry. Click Next.
-    - Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEOLScript.eol). 
+	- Click File --> New --> Other...
+	- Navigate to the Epsilon folder in the wizard and select the EOL program entry. Click Next.
+	- Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEOLScript.eol). 
     - Click Finish. The script file is created.
+
 2. Start writing commands to query your models. For example, the following script get all the elements of type _Class_ in the model and returns their name (property/attribute _name_ of the element).
-   
-	```javascript
-	var allClasses = M!Class.all();
-	("Number of classes: " + allClasses.size()).println();
-	for (c in allClasses) {
-		c.name.println();
-	}
-	```
-`M` is the model the script needs to access (more information on this follow). The method `all()` returns all the elements of the preceding type. The method `size()` returns the size of the collection. The attribute _name_ of the elements is accessed by typing the ``.name`` command after the element. All the available methods along with examples can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
+
+		```javascript
+			var allClasses = M!Class.all();
+			("Number of classes: " + allClasses.size()).println();
+			for (c in allClasses) {
+				c.name.println();
+			}
+		```
+
+The identifier `M` is the model the script needs to access (more information on this follow). The method `all()` returns all the elements of the preceding type. The method `size()` returns the size of the collection. The attribute _name_ of the elements is accessed by typing the ``.name`` command after the element. All the available methods along with examples can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
+
 3. Run the script by creating a Run Configuration.
     - Right click on the script file under the project and select Run As --> Run configurations...
     - From the wizard that opens _double_ click on the EOL Program entry in the list on the left to create a new run configuration for your script.
@@ -83,11 +86,14 @@ As EOL is the core language of Epsilon and its commands are available and can be
     - Click the Add... button.
     - Select the PTC IM Model entry as shown in the screenshot below. 
     [[/images/addModelTypeWindow.png]]
+
     - A new window opens where model information should be provided as shown in the screenshot below.
     [[/images/modelIsOpen.png]]
+
         - Name: The name of the model that will be used in **Epsilon Scripts** (e.g. M)
         - Reference: The model as this appears in the Model Explorer in PTC IM. This should be populated by clicking the Open Model button (See screenshot below). The Server, Repository and Version fields are populated automatically.
         [[/images/openModel.png]]
+
         - If you don't want to run the script on the whole model but just in a specific element (and its children) then click the Select element as root. If you know the id of the element you can directly write it in the Id of the root element field. if not, open the model in the Integrity Modeler and select the desired root element. Return to the run configuration window and click the Find ID button to automatically retrieve the id of the root element.
         - Click OK.
     - Click Apply and Run.
@@ -106,58 +112,61 @@ EVL is the language that check for the violation of constraints in models. The f
     - Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEVLScript.evl). 
     - Click Finish. The script file is created.
 2. Start writing constraints and critiques to run against your models. A critique when is violated produces a warning while a constraint that raises an Error Message. The following script checks that all the elements of type _Class_ in the model have a description (property/attribute _description_ of the element). As it is set as a constraint it will raise an error for all the Classes that violate the rule. 
-    ```javascript
-	context M!Class {
-		constraint HasName {
-			check: self.name <> ""
-			message: "Class " + self.name + " does not have a description."
-		} 
-	}
-	```
-`context M!Class` defines the elements on which the script will be run against (In this case, on elements of type Class). The check statement defines the rule (the name of the current assessed - self - element is not an empty string.) The message statement defines the returned message available to the user when a specific element violates the rule. 
-
+		
+		```javascript
+		context M!Class {
+			constraint HasName {
+				check: self.name <> ""
+				message: "Class " + self.name + " does not have a description."
+			} 
+		}
+		```
+ 	
+	The `context M!Class` statement defines the elements on which the script will be run against (In this case, on elements of type Class). The check statement defines the rule (the name of the current assessed - self - element is not an empty string.) The message statement defines the returned message available to the user when a specific element violates the rule. 
 Constraints/critiques might be more complex and include guards and fixes like the one that follows:
-        ```
-	context M!Class {
-	  
-	  critique NameShouldStartWithUpperCase {
-	    
-	    guard : self.satisfies("HasName")
-	    
-	    check : self.name.substring(0,1) = 
-	      self.name.substring(0,1).toUpperCase()
-	    
-	    message : "The name of class " + self.name + 
-	      " should start with an upper-case letter"
-	  
-	    fix {
-	      title : "Rename class " + self.name + " to " + 
-	        self.name.firstToUpperCase()
-	      
-	      do {
-	        self.name = self.name.firstToUpperCase();}
-	    }
-	  }
-	```
-This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
+	 
+		```javascript
+
+		context M!Class {
+			critique NameShouldStartWithUpperCase {
+				guard : self.satisfies("HasName")
+			    
+			    check : self.name.substring(0,1) = self.name.substring(0,1).toUpperCase()
+			    
+			    message : "The name of class " + self.name + " should start with an upper-case letter"
+			  	
+				fix {
+					title : "Rename class " + self.name + " to " + self.name.firstToUpperCase()
+				do {
+					self.name = self.name.firstToUpperCase();
+				}
+			}
+		}
+
+		```
+	This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
+
 3. Run the script by creating a Run Configuration.
-    1. Right click on the script file under the project and select Run As --> Run configurations...
-    2. From the wizard that opens _double_ click on the EVL Validation entry in the list on the left to create a new run configuration for your script.
-    3. Click on the run configuration generated under the EVL Validation entry (this should have the name of your script filename (e.g. myEVLScript).
-    4. On the right panel navigate to the Models tab.
-    5. Click the Add... button.
-    6. Select the PTC IM Model entry as shown in the screenshot below. 
+	- Right click on the script file under the project and select Run As --> Run configurations...
+	- From the wizard that opens _double_ click on the EVL Validation entry in the list on the left to create a new run configuration for your script.
+	- Click on the run configuration generated under the EVL Validation entry (this should have the name of your script filename (e.g. myEVLScript).
+	- On the right panel navigate to the Models tab.
+	- Click the Add... button.
+	- Select the PTC IM Model entry as shown in the screenshot below. 
     [[/images/addModelTypeWindow.png]]
-    7. A new window opens where model information should be provided as shown in the screenshot below.
+	
+	- A new window opens where model information should be provided as shown in the screenshot below.
     [[/images/modelIsOpen.png]]
-        1. Name: The name of the model that will be used in **Epsilon Scripts** (e.g. M)
-        2. Reference: The model as this appears in the Model Explorer in PTC IM. This should be populated by clicking the Open Model button (See screenshot below). The Server, Repository and Version fields are populated automatically.
-    [[/images/openModel.png]]
-        3. If you don't want to run the script on the whole model but just in a specific element (and its children) then click the Select element as root. If you know the id of the element you can directly write it in the Id of the root element field. if not, open the model in the Integrity Modeler and select the desired root element. Return to the run configuration window and click the Find ID button to automatically retrieve the id of the root element.
-        4. Click OK.
-    8. Click Apply and Run.
-    9. The results of running the script on the model should be presented in the **Validation** view of Eclipse as shown below. You can open the Validation view in case it is not visible by navigating to Window --> Show View --> Other --> Validation (located in the Epsilon folder).
+		- Name: The name of the model that will be used in **Epsilon Scripts** (e.g. M)
+		- Reference: The model as this appears in the Model Explorer in PTC IM. This should be populated by clicking the Open Model button (See screenshot below). The Server, Repository and Version fields are populated automatically.
+    	[[/images/openModel.png]]
+		
+		- If you don't want to run the script on the whole model but just in a specific element (and its children) then click the Select element as root. If you know the id of the element you can directly write it in the Id of the root element field. if not, open the model in the Integrity Modeler and select the desired root element. Return to the run configuration window and click the Find ID button to automatically retrieve the id of the root element.
+		- Click OK.
+	- Click Apply and Run.
+    - The results of running the script on the model should be presented in the **Validation** view of Eclipse as shown below. You can open the Validation view in case it is not visible by navigating to Window --> Show View --> Other --> Validation (located in the Epsilon folder).
     [[/images/EVLExecutedViewOnly.png]]
+
 4. To identify the element that failed a rule the user can double click on an error/warning. This will open the PTC IM and select the element on the diagram/project automatically.
 
 **NB:** EVL script might not produce output if no constraint is failed. If models are large and/or the script contains a lot of constraints/critiques the script might take time to execute. A good practice to find when the script has ended running is to add a post statement at the end of the file to print a descriptive message (e.g. Validation finished), as shown below. This message is printed in the Console view and not the Validation one.
