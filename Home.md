@@ -101,10 +101,10 @@ As EOL is the core language of Epsilon and its commands are available and can be
 EVL is the language that check for the violation of constraints in models. The following instructions describe the creation and the execution of an EVL script.
 
 1. Create a new EVL file.
-    1. Click File --> New --> Other...
-    2. Navigate to the Epsilon folder in the wizard and select the EVL Validation entry. Click Next.
-    3. Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEVLScript.evl). 
-    4. Click Finish. The script file is created.
+    - Click File --> New --> Other...
+    - Navigate to the Epsilon folder in the wizard and select the EVL Validation entry. Click Next.
+    - Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEVLScript.evl). 
+    - Click Finish. The script file is created.
 2. Start writing constraints and critiques to run against your models. A critique when is violated produces a warning while a constraint that raises an Error Message. The following script checks that all the elements of type _Class_ in the model have a description (property/attribute _description_ of the element). As it is set as a constraint it will raise an error for all the Classes that violate the rule. 
     ```javascript
 	context M!Class {
@@ -117,28 +117,28 @@ EVL is the language that check for the violation of constraints in models. The f
 `context M!Class` defines the elements on which the script will be run against (In this case, on elements of type Class). The check statement defines the rule (the name of the current assessed - self - element is not an empty string.) The message statement defines the returned message available to the user when a specific element violates the rule. 
 
 Constraints/critiques might be more complex and include guards and fixes like the one that follows:
-```javascript
-context M!Class {
-  
-  critique NameShouldStartWithUpperCase {
-    
-    guard : self.satisfies("HasName")
-    
-    check : self.name.substring(0,1) = 
-      self.name.substring(0,1).toUpperCase()
-    
-    message : "The name of class " + self.name + 
-      " should start with an upper-case letter"
-  
-    fix {
-      title : "Rename class " + self.name + " to " + 
-        self.name.firstToUpperCase()
-      
-      do {
-        self.name = self.name.firstToUpperCase();}
-    }
-  }
 ```
+	context M!Class {
+	  
+	  critique NameShouldStartWithUpperCase {
+	    
+	    guard : self.satisfies("HasName")
+	    
+	    check : self.name.substring(0,1) = 
+	      self.name.substring(0,1).toUpperCase()
+	    
+	    message : "The name of class " + self.name + 
+	      " should start with an upper-case letter"
+	  
+	    fix {
+	      title : "Rename class " + self.name + " to " + 
+	        self.name.firstToUpperCase()
+	      
+	      do {
+	        self.name = self.name.firstToUpperCase();}
+	    }
+	  }
+	```
 This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 3. Run the script by creating a Run Configuration.
     1. Right click on the script file under the project and select Run As --> Run configurations...
