@@ -15,9 +15,9 @@ You need to install the Epsilon suite (**interim** version) in the Eclipse IDE y
 2. Select the workspace.
 3. Navigate to Help --> Install new software... from the top menu.
 4. In the window that opens click the "Add..." button.
-    4.1. Insert a name for the Epsilon update site (e.g. Epsilon Interim).
-    4.2. Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/interim/
-    4.3. Click the OK button.
+    1. Insert a name for the Epsilon update site (e.g. Epsilon Interim).
+    2. Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/interim/
+    3. Click the OK button.
 
 5. From the next screen select to install the _Epsilon Core_ and _Epsilon Core Development Tools_ packages as shown in the screenshot below. Click Next. 
 [[/images/installEpsilon1.png]]
