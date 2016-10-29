@@ -1,8 +1,6 @@
 #Welcome
 Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)".
 
-
-
 ##How to install and run Epsilon with PTC Integrity Modeler support
 
 ###Install Eclipse with Modelling Tools
@@ -14,11 +12,8 @@ Extract the contents of the zip archive to a place in your hard disk. File eclip
 You need to install the Epsilon suite (**interim** version) in the Eclipse IDE you've downloaded. 
 
 1. Run Eclipse by navigating to the folder where you had the zip file extracted and run the "eclipse.exe" file.
-
 2. Select the workspace.
-
 3. Navigate to Help --> Install new software... from the top menu.
-
 4. In the window that opens click the "Add..." button.
     1. Insert a name for the Epsilon update site (e.g. Epsilon Interim).
     2. Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/interim/
