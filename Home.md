@@ -1,6 +1,7 @@
-Welcome to the emc-ptcim wiki!
+#Welcome
+Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first time visitors, we suggest to start with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki/Home/_edit#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and the proceed to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki/Home/_edit#how-to-create-and-run-a-new-script)"
 
-##How to install and run Epsilon with PTC Integrity Modeller support
+##How to install and run Epsilon with PTC Integrity Modeler support
 
 ###Install Eclipse with Modelling Tools
 You need to install the Eclipse IDE containing the modelling tools. For this specific driver you need to download the **Windows 32-bit** installation. You can download the Eclipse MARS version containing the modelling framework from [here](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-modeling-mars-2-win32.zip). 
@@ -32,7 +33,7 @@ You need to install the Epsilon suite (**interim** version) in the Eclipse IDE y
 
 **NB:** Epsilon requires Java to be installed. You need to download and install a **_32-bit_** Java version (JRE or JDK) to work with PTC models. Download Java from [here](https://www.java.com/en/download/manual.jsp#win). Step by step instructions on how to install Java are available from Oracle's website [here](https://www.java.com/en/download/help/windows_offline_download.xml).
 
-###Install the PTC Integrity Modeller (IM) driver
+###Install the PTC Integrity Modeler (IM) driver
 Before using Epsilon for accessing your PTC IM models you need to install the PTC IM driver for epsilon. You can do this by using the appropriate update site. Step by step instructions follow.
 
 1. Run Eclipse by navigating to the folder where you had the zip file extracted and run the "eclipse.exe" file.
@@ -45,7 +46,7 @@ Before using Epsilon for accessing your PTC IM models you need to install the PT
     1. Insert a name for the PTC IM driver's update site (e.g. Epsilon PTC IM).
     2. Copy and paste this URL in the Location field: https://dl.bintray.com/zolotas4/EpsilonPTC
     3. Click the OK button.
-5. From the next screen select to install the _EMC PTC Integrity Modeller_ package as shown in the screenshot below. Click Next.
+5. From the next screen select to install the _EMC PTC Integrity Modeler_ package as shown in the screenshot below. Click Next.
 [[/images/PTCDriverInstall1.png]]
 
 6. Click next in the next screen.
@@ -60,7 +61,7 @@ Double click the eclipse.exe file located in the folder you have extracted the E
 ##How to create and run a new script
 ###General information
 
-Epsilon consists of a number of model management languages each of which offers different model management functionality. For example, the Epsilon Generation Language (EGL) can be used to generate textual artefacts (e.g. code) from models. The base (core) language for all the others is the Epsilon Object Language (EOL), a language that can be used to query models. All the other languages inherit for EOL and thus can run all the EOL commands along with their own specific ones. The are many languages available in Epsilon, among others the Epsilon Validation Language (EVL) for check constraints in models, the Epsilon Transformation Language (ETL) for model-to-model transformation, the Epsilon Merging Language (EML) for model merging, etc. The [Epsilon website](http://www.eclipse.org/epsilon/) and the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) contain a complete list of the available Epsilon languages, [documentation](http://www.eclipse.org/epsilon/doc/) and [examples](http://www.eclipse.org/epsilon/examples/).
+Epsilon consists of a number of model management languages each of which offers different model management functionality. For example, the Epsilon Generation Language (EGL) can be used to generate textual artifacts (e.g. code) from models. The base (core) language for all the others is the Epsilon Object Language (EOL), a language that can be used to query models. All the other languages inherit for EOL and thus can run all the EOL commands along with their own specific ones. The are many languages available in Epsilon, among others the Epsilon Validation Language (EVL) for check constraints in models, the Epsilon Transformation Language (ETL) for model-to-model transformation, the Epsilon Merging Language (EML) for model merging, etc. The [Epsilon website](http://www.eclipse.org/epsilon/) and the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) contain a complete list of the available Epsilon languages, [documentation](http://www.eclipse.org/epsilon/doc/) and [examples](http://www.eclipse.org/epsilon/examples/).
 
 
 ###Create a project
