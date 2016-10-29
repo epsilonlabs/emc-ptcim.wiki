@@ -1,10 +1,10 @@
-* Home
-* How to install and run Epsilon with PTC Integrity Modeler support
-    * Install Eclipse with Modelling Tools
-    * Install Epsilon
-    * Install the PTC Integrity Modeler (IM) driver
-    * How to run Eclipse with Epsilon and PTC IM support
-* How to create and run a new script
-    * Create a project
-    * Create and run an EOL script
-    * Create and run an EVL script
+* [Home](https://github.com/epsilonlabs/emc-ptcim/wiki#welcome)
+* [How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)
+    * [Install Eclipse with Modelling Tools](https://github.com/epsilonlabs/emc-ptcim/wiki#install-eclipse-with-modelling-tools)
+    * [Install Epsilon](https://github.com/epsilonlabs/emc-ptcim/wiki#install-epsilon)
+    * [Install the PTC Integrity Modeler (IM) driver](https://github.com/epsilonlabs/emc-ptcim/wiki#install-the-ptc-integrity-modeler-im-driver)
+    * [How to run Eclipse with Epsilon and PTC IM support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-run-eclipse-with-epsilon-and-ptc-im-support)
+* [How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)
+    * [Create a project](https://github.com/epsilonlabs/emc-ptcim/wiki#create-a-project)
+    * [Create and run an EOL script](https://github.com/epsilonlabs/emc-ptcim/wiki#create-and-run-an-eol-script)
+    * [Create and run an EVL script](https://github.com/epsilonlabs/emc-ptcim/wiki#create-and-run-an-evl-script)
