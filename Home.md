@@ -68,13 +68,11 @@ As EOL is the core language of Epsilon and its commands are available and can be
 
 2. Start writing commands to query your models. For example, the following script get all the elements of type _Class_ in the model and returns their name (property/attribute _name_ of the element).
 
-		```javascript
 			var allClasses = M!Class.all();
 			("Number of classes: " + allClasses.size()).println();
 			for (c in allClasses) {
 				c.name.println();
 			}
-		```
 
 The identifier `M` is the model the script needs to access (more information on this follow). The method `all()` returns all the elements of the preceding type. The method `size()` returns the size of the collection. The attribute _name_ of the elements is accessed by typing the ``.name`` command after the element. All the available methods along with examples can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 
@@ -113,20 +111,16 @@ EVL is the language that check for the violation of constraints in models. The f
     - Click Finish. The script file is created.
 2. Start writing constraints and critiques to run against your models. A critique when is violated produces a warning while a constraint that raises an Error Message. The following script checks that all the elements of type _Class_ in the model have a description (property/attribute _description_ of the element). As it is set as a constraint it will raise an error for all the Classes that violate the rule. 
 		
-		```javascript
 		context M!Class {
 			constraint HasName {
 				check: self.name <> ""
 				message: "Class " + self.name + " does not have a description."
 			} 
 		}
-		```
  	
 	The `context M!Class` statement defines the elements on which the script will be run against (In this case, on elements of type Class). The check statement defines the rule (the name of the current assessed - self - element is not an empty string.) The message statement defines the returned message available to the user when a specific element violates the rule. 
 Constraints/critiques might be more complex and include guards and fixes like the one that follows:
 	 
-		```javascript
-
 		context M!Class {
 			critique NameShouldStartWithUpperCase {
 				guard : self.satisfies("HasName")
@@ -143,7 +137,6 @@ Constraints/critiques might be more complex and include guards and fixes like th
 			}
 		}
 
-		```
 	This critique checks if the name of a Class element starts with upper case. The guard defines another rule that it is a prerequisite for this critique (a Class should have a name and if this is true then it should start with capital). The fix proposes a solution to the user through the user interface (title statement) and executes a command if selected (do statement). All the available methods along with examples on EVL can be found at the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) and the [Epsilon website](http://www.eclipse.org/epsilon/).
 
 3. Run the script by creating a Run Configuration.
