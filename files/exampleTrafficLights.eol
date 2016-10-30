@@ -7,7 +7,7 @@ for (c in allClasses) {
 }
 ("").println();
 
-
+/*
 ("Printing the names of all the classes in the software package").println();
 ("-------------------------------------------------------------").println();
 var allPackages = M!Package.all();
@@ -19,6 +19,7 @@ for (c in classesInSoftware) {
 }
 ("").println();
 
+/*
 ("Getting the id of the actors which name contains the letter g").println();
 ("-------------------------------------------------------------").println();
 var allActors = M!Actor.all();
@@ -41,6 +42,7 @@ if (not pedestrianActors.isEmpty()) {
 }
 ("").println();
 
+/*
 ("Revert the name back to Pedestrian").println();
 ("----------------------------------").println();
 var pedestrianActor = allActors.selectOne(a | a.name.equals("Walker"));
@@ -48,12 +50,3 @@ if (pedestrianActor <> null) {
 	pedestrianActor.name = "Pedestrian";
 }
 ("").println();
-*/
-
-("Tracking changes").println();
-("----------------").println();
-var theChangeNote = M!ChangeNote.all().first();
-var affectedItems = theChangeNote.UniqueChangedObject;
-for (anItem in affectedItems) {
-	anItem.name.println();
-}
