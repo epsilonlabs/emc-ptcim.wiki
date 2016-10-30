@@ -36,7 +36,7 @@ Before using Epsilon for accessing your PTC IM models you need to install the PT
     - Insert a name for the PTC IM driver's update site (e.g. Epsilon PTC IM).
     - Copy and paste this URL in the Location field: https://dl.bintray.com/zolotas4/EpsilonPTC
     - Click the OK button.
-5. From the next screen select to install the _EMC PTC Integrity Modeler_ package as shown in the screenshot below. Click Next.
+5. From the next screen select to install the _Epsilon PTC IM Driver_ package as shown in the screenshot below. Click Next.
 [[/images/PTCDriverInstall1.png]]
 6. Click next in the next screen.
 7. Accept the license agreement and click finish.
