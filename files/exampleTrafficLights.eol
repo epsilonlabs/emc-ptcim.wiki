@@ -1,0 +1,59 @@
+("Printing the size and the names of all the classes in the model").println();
+("---------------------------------------------------------------").println();
+var allClasses = M!Class.all();
+("Number of classes: " + allClasses.size()).println();
+for (c in allClasses) {
+	c.name.println();
+}
+("").println();
+
+
+("Printing the names of all the classes in the software package").println();
+("-------------------------------------------------------------").println();
+var allPackages = M!Package.all();
+var softwarePackage = allPackages.selectOne(p | p.name.equals("Software"));
+var objectsInSoftware = softwarePackage.childObject;
+var classesInSoftware = objectsInSoftware.select(o | o.type.equals("Class"));
+for (c in classesInSoftware) {
+	c.name.println();
+}
+("").println();
+
+("Getting the id of the actors which name contains the letter g").println();
+("-------------------------------------------------------------").println();
+var allActors = M!Actor.all();
+var allActorsWithA = allActors.select(a | a.name.contains("g"));
+for (a in allActorsWithA) {
+	a.id.println();
+}
+("").println();
+
+/*
+("Change the name of the actor Pedestrian to Walker").println();
+("-------------------------------------------------").println();
+var pedestrianActors = allActors.select(a | a.name.equals("Pedestrian"));
+if (not pedestrianActors.isEmpty()) {
+	("There's an actor called Pedestrian. I will now change the name").println();
+	pedestrianActors.first().name = "Walker";
+	("Done").println();
+} else {
+	("There's no actor called Pedestrian").println();
+}
+("").println();
+
+("Revert the name back to Pedestrian").println();
+("----------------------------------").println();
+var pedestrianActor = allActors.selectOne(a | a.name.equals("Walker"));
+if (pedestrianActor <> null) {
+	pedestrianActor.name = "Pedestrian";
+}
+("").println();
+*/
+
+("Tracking changes").println();
+("----------------").println();
+var theChangeNote = M!ChangeNote.all().first();
+var affectedItems = theChangeNote.UniqueChangedObject;
+for (anItem in affectedItems) {
+	anItem.name.println();
+}

@@ -98,7 +98,7 @@ The identifier `M` is the model the script needs to access (more information on 
     - The results of running the script on the model should be presented in the Console view of Eclipse as shown below. You can open the Console view in case it is not visible by navigating to Window --> Show View --> Console.
     [[/images/EOLExecutedConsoleOnly.png]]
 
-**TODO: UPLOAD AND SHARE AN EOL SCRIPT**
+Download an example that queries the Traffic Lights example model provided by PTC IM from [here](/files/exampleTrafficLights.eol).
 
 ###Create and run an EVL script
 
