@@ -109,12 +109,12 @@ EVL is a language for expressing validation constraints for models. The followin
     - Navigate to the Epsilon folder in the wizard and select the EVL Validation entry. Click Next.
     - Select the project where the script should be saved (e.g. MyProject) and give a new to the script (e.g. myEVLScript.evl). 
     - Click Finish. The script file is created.
-2. Start writing constraints and critiques to run against your models. When violated, a critique produces a warning while a constraint produces an error. The following script checks that all the elements of type _Class_ in the model have a description (property/attribute _description_ of the element). As a constraint, it will raise errors for all the Classes that violate the rule. 
+2. Start writing constraints and critiques to run against your models. When violated, a critique produces a warning while a constraint produces an error. The following script checks that all the elements of type _Class_ in the model have a name (property/attribute _name_ of the element). As a constraint, it will raise errors for all the Classes that violate the rule. 
 		
 		context Class {
 			constraint HasName {
 				check: self.name <> ""
-				message: "Class " + self.name + " does not have a description."
+				message: "Class " + self + " does not have a name."
 			} 
 		}
  	
@@ -133,7 +133,8 @@ Constraints/critiques can be more complex and include guards and fixes like the 
 					title : "Rename class " + self.name + " to " + self.name.firstToUpperCase()
 				do {
 					self.name = self.name.firstToUpperCase();
-				}
+				   }
+                                }
 			}
 		}
 
