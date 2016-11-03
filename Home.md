@@ -134,7 +134,7 @@ Constraints/critiques can be more complex and include guards and fixes like the 
 				do {
 					self.name = self.name.firstToUpperCase();
 				   }
-            }
+                }
 			}
 		}
 
