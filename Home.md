@@ -9,14 +9,14 @@ You need to download and install a copy of the Eclipse Modeling Distribution. Fo
 Extract the contents of the zip archive to a place in your hard disk. File eclipse.exe used to run the Eclipse IDE. In the first screen you will be asked to select a workspace in your hard disk where your projects will be (or are) stored.
 
 ###Install Epsilon
-You need to install the Epsilon suite (**interim** version) in the Eclipse IDE you've downloaded. 
+You need to install the Epsilon suite in the Eclipse IDE you've downloaded. 
 
 1. Run Eclipse by navigating to the folder where you had the zip file extracted and run the "eclipse.exe" file.
 2. Select the workspace.
 3. Navigate to Help --> Install new software... from the top menu.
 4. In the window that opens click the "Add..." button.
     - Insert a name for the Epsilon update site (e.g. Epsilon Interim).
-    - Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/interim/
+    - Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/updates/
     - Click the OK button.
 5. From the next screen select the _Epsilon Core_ and _Epsilon Core Development Tools_ packages for installation as shown in the screenshot below. Click Next. 
 [[/images/installEpsilon1.png]]
@@ -34,7 +34,7 @@ Before using Epsilon to access your PTC IM models you need to install the PTC IM
 3. Navigate to Help --> Install new software... from the top menu.
 4. In the window that opens click the "Add..." button.
     - Insert a name for the PTC IM driver's update site (e.g. Epsilon PTC IM).
-    - Copy and paste this URL in the Location field: https://dl.bintray.com/zolotas4/EpsilonPTC
+    - Copy and paste this URL in the Location field: http://www.zolotas.net/EpsilonPTC/updates
     - Click the OK button.
 5. From the next screen select the _Epsilon PTC IM Driver_ package for installation as shown in the screenshot below. Click Next.
 [[/images/PTCDriverInstall1.png]]
