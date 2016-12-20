@@ -15,7 +15,7 @@ You need to install the Epsilon suite in the Eclipse IDE you've downloaded.
 2. Select the workspace.
 3. Navigate to Help --> Install new software... from the top menu.
 4. In the window that opens click the "Add..." button.
-    - Insert a name for the Epsilon update site (e.g. Epsilon Interim).
+    - Insert a name for the Epsilon update site (e.g. Epsilon Update Site).
     - Copy and paste this URL in the Location field: http://download.eclipse.org/epsilon/updates/
     - Click the OK button.
 5. From the next screen select the _Epsilon Core_ and _Epsilon Core Development Tools_ packages for installation as shown in the screenshot below. Click Next. 
