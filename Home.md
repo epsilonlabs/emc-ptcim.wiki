@@ -1,14 +1,14 @@
-#Welcome
+# Welcome
 Welcome to the Epsilon's PTC Integrity Modeler wiki. This wiki provides instructions on how to install the Epsilon EMC driver for accessing PTC IM models in Eclipse. Use the menu below to navigate to the desired section. For first-time visitors, we suggest starting with section "[How to install and run Epsilon with PTC Integrity Modeler support](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install-and-run-epsilon-with-ptc-integrity-modeler-support)" and then proceeding to the tutorials provided in section "[How to create and run a new script](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-create-and-run-a-new-script)".
 
-##How to install and run Epsilon with PTC Integrity Modeler support
+## How to install and run Epsilon with PTC Integrity Modeler support
 
-###Install Eclipse with Modelling Tools
+### Install Eclipse with Modelling Tools
 You need to download and install a copy of the Eclipse Modeling Distribution. For this driver you need to download the **Windows 32-bit** installation. You can download the Mars version of the Eclipse Modeling Distribution [here](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-modeling-mars-2-win32.zip). 
 
 Extract the contents of the zip archive to a place in your hard disk. File eclipse.exe used to run the Eclipse IDE. In the first screen you will be asked to select a workspace in your hard disk where your projects will be (or are) stored.
 
-###Install Epsilon
+### Install Epsilon
 You need to install the Epsilon suite in the Eclipse IDE you've downloaded. 
 
 1. Run Eclipse by navigating to the folder where you had the zip file extracted and run the "eclipse.exe" file.
@@ -26,7 +26,7 @@ You need to install the Epsilon suite in the Eclipse IDE you've downloaded.
 
 **NB:** Epsilon requires Java to be installed. You need to download and install a **_32-bit_** Java version (JRE or JDK) to work with PTC models. Download Java from [here](https://www.java.com/en/download/manual.jsp#win). Step by step instructions on how to install Java are available from Oracle's website [here](https://www.java.com/en/download/help/windows_offline_download.xml).
 
-###Install the PTC Integrity Modeler (IM) driver
+### Install the PTC Integrity Modeler (IM) driver
 Before using Epsilon to access your PTC IM models you need to install the PTC IM driver for Epsilon. Step by step instructions follow.
 
 1. Run Eclipse by navigating to the folder where you had the zip file extracted and run the "eclipse.exe" file.
@@ -42,14 +42,14 @@ Before using Epsilon to access your PTC IM models you need to install the PTC IM
 7. Accept the license agreement and click Finish.
 8. Eclipse will install Epsilon and will ask you to accept installation from unsigned sources. Click OK and when prompted to restart click yes.
 
-###How to run Eclipse with Epsilon and PTC IM support
+### How to run Eclipse with Epsilon and PTC IM support
 Double click the eclipse.exe file located in the folder you have extracted the Eclipse zip archive. Select your workspace. Assuming you have Eclipse, Epsilon and the PTC IM driver installed as described in the [previous steps](https://github.com/epsilonlabs/emc-ptcim/wiki#how-to-install)) you are ready to create new projects and Epsilon scripts to manage your models.
 
-##How to create and run a new script
+## How to create and run a new script
 
 Epsilon consists of a number of model management languages each of which offers different model management functionality. For example, the Epsilon Generation Language (EGL) can be used to generate textual artefacts (e.g. code) from models. The base (core) language of Epsilon is the Epsilon Object Language (EOL) and all other languages in Epsilon use it as an embedded expression language. The are many languages available in Epsilon, among others the Epsilon Validation Language (EVL) for check constraints in models, the Epsilon Transformation Language (ETL) for model-to-model transformation, the Epsilon Merging Language (EML) for model merging, etc. The [Epsilon website](http://www.eclipse.org/epsilon/) and the [Epsilon Book](http://www.eclipse.org/epsilon/doc/book/) contain a complete list of the available Epsilon languages, [documentation](http://www.eclipse.org/epsilon/doc/) and [examples](http://www.eclipse.org/epsilon/examples/).
 
-###Create a project
+### Create a project
 Before you can create an Epsilon script you need to create a Project.
  
 1. Open Eclipse and click File --> New --> Project...
@@ -57,7 +57,7 @@ Before you can create an Epsilon script you need to create a Project.
 3. Click Next.
 4. Give a name to your project (e.g. MyProject) and click Finish.
 
-###Create and run an EOL script
+### Create and run an EOL script
 As EOL is the core language of Epsilon and is reused in all other languages of the platform, the first tutorial will be on how to create and run an EOL script to query a model.
 
 1. Create a new EOL file.
@@ -100,7 +100,7 @@ The method `all()` returns all the elements of the preceding type. The method `s
 
 Download an example that queries the Traffic Lights example model provided by PTC IM from [here](/epsilonlabs/emc-ptcim/wiki/files/exTrafficLights.eol).
 
-###Create and run an EVL script
+### Create and run an EVL script
 
 EVL is a language for expressing validation constraints for models. The following instructions describe the creation and execution of an EVL script.
 
